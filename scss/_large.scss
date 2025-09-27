@@ -1,0 +1,50 @@
+header, nav, main {
+    max-width: 960px;
+    margin: auto;
+}
+div.allcards {
+
+   section {
+  flex-basis: calc(33.3333% - (($gutter * 2) / 3));
+}
+}
+/* NAVIGATION STUFF GOES HERE  */
+#myButton {
+    display: none;
+}
+ul.menuLinks li a {
+    padding: .4rem;
+}
+ul.menuLinks, ul.menuLinks.open {
+    display: flex;
+    justify-content: flex-end;
+}
+ul.menuLinks a:hover {
+    background-color: $secondaryColor;
+}
+footer div {
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+footer section.social {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+
+  a {
+    width: auto; // prevent squishing
+  }
+}
+div.allcards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; // ← this centers rows
+
+  gap: $gutter;
+
+  section {
+    flex: 0 1 calc(33.333% - (($gutter * 2) / 3)); // 3 per row
+    max-width: calc(33.333% - (($gutter * 2) / 3)); // optional but helps sizing
+  }
+}

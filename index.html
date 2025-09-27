@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Jackrabbit Slim's Diner</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/styles.min.css">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Monoton&display=swap" rel="stylesheet">
+
+
+ 
+</head>
+
+<body>
+
+  <!-- Header -->
+  <div id="headerWrapper">
+  <header>
+    <img src="images/logo.png" alt="Jackrabbit Slim's Diner logo" width="150">
+    <span>Jackrabbit Slim's Diner</span>
+  </header>
+</div>
+
+  <!-- Navigation -->
+  <div id="navWrapper">
+    <nav>
+      <button id="myButton" aria-label="Toggle navigation menu"></button>
+      <ul class="menuLinks">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Specials</a></li>
+        <li class="active"><a href="#">Menu</a></li>
+        <li><a href="#">Events</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Main Content -->
+  <div id="mainWrapper">
+    <main>
+      <h1>Jackrabbit Slim's Menu</h1>
+
+      <div class="allcards">
+        <section>
+          <h2>Breakfast</h2>
+          <img src="images/breakfast.webp" alt="Assorted breakfast items" width="800" height="500">
+          <p>Classic American breakfasts served all day with a retro twist.</p>
+          <a href="#">View Breakfast Menu</a>
+        </section>
+
+<section>
+  <h2>Dinner Menu</h2>
+  <img src="images/burger.webp" alt="Classic diner dinner plate with burger, fries, and sides" width="800" height="500">
+  <p>From juicy burgers to hearty meatloaf, our dinner menu brings back the golden age of comfort food — served with retro flair and a smile.</p>
+  <a href="#">View Dinner Menu</a>
+</section>
+
+
+        <section>
+          <h2>Salads</h2>
+          <img src="images/salad.webp" alt="Fresh salad" width="800" height="500">
+          <p>Crisp, fresh, and colorful salads for every appetite.</p>
+          <a href="#">View Salad Menu</a>
+        </section>
+
+        <section>
+          <h2>Shakes & Desserts</h2>
+          <img src="images/shakes.webp" alt="Milkshakes and desserts" width="800" height="500">
+          <p>Thick milkshakes, pies, and everything sweet from the '50s!</p>
+          <a href="#">View Dessert Menu</a>
+        </section>
+
+        <section>
+          <h2>Soups</h2>
+          <img src="images/soups.webp" alt="Homemade soups" width="800" height="500">
+          <p>Homestyle soups made fresh daily with quality ingredients.</p>
+          <a href="#">View Soup Menu</a>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <div id="footerWrapper">
+    <footer>
+      <div class="footer-container">
+
+       <section class="contact">
+  <h2>Contact Information</h2>
+  <p><ion-icon name="person-outline"></ion-icon> Vincent Vega</p>
+  <p><ion-icon name="business-outline"></ion-icon> Jackrabbit Slim's Diner</p>
+  <p><ion-icon name="mail-outline"></ion-icon> <a href="mailto:vincent@slimsdiner.com">vincent@slimsdiner.com</a></p>
+  <p><ion-icon name="globe-outline"></ion-icon> <a href="https://www.slimsdiner.com">slimsdiner.com</a></p>
+  <p><ion-icon name="call-outline"></ion-icon> <a href="tel:+18015551234">(801) 555-1234</a></p>
+</section>
+
+<!-- Social Icons -->
+<section class="social">
+  <h2>Follow Us</h2>
+  <a href="https://www.facebook.com/" aria-label="Facebook"><ion-icon name="logo-facebook"></ion-icon></a>
+  <a href="x.com" aria-label="Twitter"><ion-icon name="logo-twitter"></ion-icon></a>
+  <a href="https://www.linkedin.com/" aria-label="LinkedIn"><ion-icon name="logo-linkedin"></ion-icon></a>
+  <a href="https://www.instagram.com/" aria-label="Instagram"><ion-icon name="logo-instagram"></ion-icon></a>
+  <a href="https://www.youtube.com/" aria-label="YouTube"><ion-icon name="logo-youtube"></ion-icon></a>
+  <a href="https://www.tiktok.com/en/" aria-label="TikTok"><ion-icon name="logo-tiktok"></ion-icon></a>
+</section>
+
+<!-- Address -->
+<section class="location">
+  <h2>Our Location</h2>
+  <p><ion-icon name="location-outline"></ion-icon></p>
+  <address>
+    1950s Throwback Blvd<br>
+    Retroville, CA 90210<br>
+    United States
+  </address>
+</section>
+
+      </div>
+
+     <p class="legal">
+  &copy; <span id="year"></span> Jackrabbit Slim's Diner. All rights reserved.
+</p>
+    </footer>
+  </div> <!-- end footer wrapper -->
+   <script src="js/scripts.js"></script>
+   <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html> 

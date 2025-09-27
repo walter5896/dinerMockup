@@ -1,0 +1,36 @@
+
+#headerWrapper {
+    header{padding: 2rem $gutter;}
+    h1 {font-size: 2rem;}
+}
+div.allcards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; // centers both rows
+
+  gap: $gutter;
+
+  section {
+    flex: 0 1 calc(50% - ($gutter)); // two per row
+    max-width: calc(50% - ($gutter)); // optional for consistency
+  }
+}
+footer div {
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+}
+footer section.social {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); // 3 icons per row
+  gap: 1rem;
+  justify-items: center;
+
+  a {
+    justify-self: center;
+    width: auto;
+  }
+}
+
+
+
